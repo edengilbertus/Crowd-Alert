@@ -1,0 +1,5 @@
+{
+  "name": "Crowd Alert",
+  "description": "A modern community incident reporting and alert application.",
+  "requestFramePermissions": ["geolocation"]
+}
